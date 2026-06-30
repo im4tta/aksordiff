@@ -1,4 +1,4 @@
-# DocDiff4
+# AksorDiff
 
 A web-based document comparison tool for comparing and visualizing differences between documents.
 
@@ -14,7 +14,7 @@ A web-based document comparison tool for comparing and visualizing differences b
 ## Project Structure
 
 ```
-docdiff4/
+aksordiff/
 ├── index.html          # Main HTML entry point
 ├── vercel.json         # Vercel deployment configuration
 ├── css/
