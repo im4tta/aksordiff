@@ -1,0 +1,5 @@
+/* i18n — CSS for Khmer language and layout optimizations */
+[lang="km"] body { font-family:'Noto Sans Khmer','Inter',system-ui,sans-serif; }
+[lang="km"] .editor, [lang="km"] .result-editor { font-family:'Noto Sans Khmer','JetBrains Mono',monospace; line-height: 1.95; }
+[lang="km"] .diff-hdr > div { font-family:'Noto Sans Khmer',monospace; }
+[lang="km"] .dc { font-family:'Noto Sans Khmer','JetBrains Mono',monospace; line-height: 1.95; }

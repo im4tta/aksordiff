@@ -1,0 +1,52 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Dependency directories
+node_modules/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Output/Build
+dist/
+build/
+.next/
+out/
+
+# IDE/Editors
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Sessions
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.local*
+
+# Local storage simulation / testing caches
+ddp_last_result
+ddp_autosave
+ddp_sessions
+ddp_options
